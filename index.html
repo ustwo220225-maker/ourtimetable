@@ -1,19 +1,4 @@
-
-                        <!DOCTYPE html>
-                        <html lang="en">
-                        <head>
-                            <meta charset="UTF-8">
-                            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-              <style>
-                body {
-                  background-color: white; /* Ensure the iframe has a white background */
-                }
-    
-                
-              </style>
-                        </head>
-                        <body>
-                            <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -28,9 +13,9 @@
 
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #1a0033 0%, #2d1b4e 25%, #4a2c6b 50%, #6b3d88 75%, #8e4aa5 100%);
+            background: linear-gradient(135deg, #3a0035 0%, #5a1a52 25%, #7b2c70 50%, #9d3e8e 75%, #bf50ac 100%);
             min-height: 100vh;
-            padding: 20px;
+            padding: 10px;
             position: relative;
             overflow-x: auto;
         }
@@ -127,13 +112,12 @@
         .header {
             background: rgba(255, 105, 180, 0.15);
             backdrop-filter: blur(20px);
-            border-radius: 40px;
-            padding: 40px;
+            border-radius: 20px;
+            padding: 20px;
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 20px;
             border: 3px solid rgba(255, 105, 180, 0.3);
-            box-shadow: 0 30px 60px rgba(255, 105, 180, 0.2), 
-                        inset 0 0 30px rgba(255, 105, 180, 0.1);
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.2);
             position: relative;
             overflow: hidden;
         }
@@ -160,102 +144,59 @@
         }
 
         .header h1 {
-            font-size: 4rem;
-            background: linear-gradient(45deg, #ff69b4, #ff1493, #ff69b4);
-            background-size: 200% 200%;
+            font-size: 2.5rem;
+            color: white;
+            margin-bottom: 15px;
+            text-shadow: 0 0 30px rgba(255, 105, 180, 0.8);
+            font-weight: 700;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .heart-icon {
+            font-size: 2.5rem;
+            color: #ff69b4;
+            animation: pulse-heart 1.5s ease-in-out infinite alternate;
+            filter: drop-shadow(0 0 15px rgba(255, 105, 180, 0.8));
+        }
+
+        @keyframes pulse-heart {
+            from { transform: scale(1); filter: drop-shadow(0 0 15px rgba(255, 105, 180, 0.8)); }
+            to { transform: scale(1.1); filter: drop-shadow(0 0 25px rgba(255, 105, 180, 1)); }
+        }
+
+        .name {
+            font-size: 2.5rem;
+            background: linear-gradient(45deg, #ff69b4, #ff1493);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            animation: gradient-text 3s ease-in-out infinite;
-            margin-bottom: 15px;
-            text-shadow: 0 0 30px rgba(255, 105, 180, 0.5);
-            font-weight: 700;
-        }
-
-        @keyframes gradient-text {
-            0%, 100% { background-position: 0% 50%; }
-            50% { background-position: 100% 50%; }
-        }
-
-        .bouncing-heart {
-            font-size: 4.5rem;
-            display: inline-block;
-            animation: bounce-heart 2s infinite, glow 2s ease-in-out infinite alternate;
-            filter: drop-shadow(0 0 20px rgba(255, 105, 180, 0.8));
-        }
-
-        @keyframes bounce-heart {
-            0%, 20%, 50%, 80%, 100% { transform: translateY(0) scale(1); }
-            40% { transform: translateY(-20px) scale(1.1); }
-            60% { transform: translateY(-10px) scale(1.05); }
-        }
-
-        @keyframes glow {
-            from { filter: drop-shadow(0 0 20px rgba(255, 105, 180, 0.8)); }
-            to { filter: drop-shadow(0 0 40px rgba(255, 105, 180, 1)); }
+            text-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
         }
 
         .subtitle {
-            font-size: 2.2rem;
+            font-size: 1.3rem;
             background: linear-gradient(45deg, #ffc0cb, #ff69b4);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
             font-weight: 600;
-            margin-bottom: 25px;
-        }
-
-        .quick-stats {
-            display: flex;
-            justify-content: center;
-            gap: 25px;
-            flex-wrap: wrap;
-        }
-
-        .stat-badge {
-            background: linear-gradient(45deg, #ff1493, #ff69b4, #ffc0cb);
-            color: white;
-            padding: 15px 30px;
-            border-radius: 30px;
-            font-weight: 700;
-            font-size: 1.1rem;
-            box-shadow: 0 10px 30px rgba(255, 20, 147, 0.4);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            transition: all 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .stat-badge::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: -100%;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
-            transition: left 0.5s;
-        }
-
-        .stat-badge:hover::before {
-            left: 100%;
-        }
-
-        .stat-badge:hover {
-            transform: translateY(-5px) scale(1.05);
-            box-shadow: 0 15px 40px rgba(255, 20, 147, 0.6);
+            margin-bottom: 10px;
         }
 
         .timetable-container {
             background: rgba(255, 105, 180, 0.1);
             backdrop-filter: blur(20px);
-            border-radius: 35px;
-            padding: 30px;
+            border-radius: 20px;
+            padding: 15px;
             border: 3px solid rgba(255, 105, 180, 0.3);
-            box-shadow: 0 30px 60px rgba(255, 105, 180, 0.2);
-            margin-bottom: 40px;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.2);
+            margin-bottom: 20px;
             position: relative;
-            overflow: hidden;
+            overflow: auto;
         }
 
         .timetable-container::before {
@@ -274,56 +215,59 @@
 
         .timetable {
             display: grid;
-            grid-template-columns: 140px repeat(5, 1fr);
-            gap: 12px;
-            margin-bottom: 20px;
+            grid-template-columns: 100px repeat(5, 1fr);
+            gap: 8px;
+            margin-bottom: 10px;
+            min-width: 800px; /* Ensures horizontal scroll on very small screens */
         }
 
         .time-header, .day-header {
-            padding: 20px;
+            padding: 12px 8px;
             text-align: center;
             font-weight: 700;
-            border-radius: 25px;
-            border: 3px solid;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border-radius: 15px;
+            border: 2px solid;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             position: relative;
             overflow: hidden;
         }
 
         .time-header:hover, .day-header:hover {
-            transform: scale(1.05) translateY(-5px);
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            transform: scale(1.05) translateY(-3px);
+            box-shadow: 0 12px 25px rgba(0, 0, 0, 0.4);
         }
 
         .time-header {
             background: linear-gradient(135deg, #4a148c, #6a1b9a, #8e24aa);
             color: white;
             border-color: #ff69b4;
-            writing-mode: vertical-lr;
-            font-size: 1rem;
+            font-size: 0.8rem;
             text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
         }
 
         .day-header {
             background: linear-gradient(135deg, #ff1493, #ff69b4, #ffc0cb);
             color: white;
             border-color: #ff1493;
-            font-size: 1.3rem;
+            font-size: 1rem;
             text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
         }
 
         .class-slot {
-            padding: 16px;
-            border-radius: 25px;
+            padding: 10px 6px;
+            border-radius: 15px;
             text-align: center;
             font-weight: 600;
-            min-height: 90px;
+            min-height: 70px;
             display: flex;
             flex-direction: column;
             justify-content: center;
-            border: 4px solid;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 3px solid;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
             transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             cursor: pointer;
             position: relative;
@@ -350,8 +294,8 @@
         }
 
         .class-slot:hover {
-            transform: scale(1.1) rotate(1deg) translateY(-8px);
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+            transform: scale(1.05) translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
         }
 
         .arjun-class {
@@ -377,19 +321,19 @@
         .lunch-together::after {
             content: '✨';
             position: absolute;
-            top: 5px;
-            right: 5px;
-            font-size: 1.5rem;
+            top: 3px;
+            right: 3px;
+            font-size: 1.2rem;
             animation: sparkle 2s infinite;
         }
 
         @keyframes pulse-lunch {
             0%, 100% { 
-                box-shadow: 0 10px 30px rgba(255, 193, 7, 0.4);
+                box-shadow: 0 8px 20px rgba(255, 193, 7, 0.4);
                 transform: scale(1);
             }
             50% { 
-                box-shadow: 0 15px 50px rgba(255, 193, 7, 0.8);
+                box-shadow: 0 12px 30px rgba(255, 193, 7, 0.8);
                 transform: scale(1.02);
             }
         }
@@ -412,39 +356,40 @@
         }
 
         .person-tag {
-            font-size: 0.9rem;
-            margin-bottom: 8px;
+            font-size: 0.7rem;
+            margin-bottom: 4px;
             background: rgba(255, 255, 255, 0.25);
-            padding: 4px 12px;
-            border-radius: 15px;
+            padding: 2px 8px;
+            border-radius: 10px;
             display: inline-block;
             font-weight: 700;
             backdrop-filter: blur(10px);
         }
 
         .class-name {
-            font-size: 1rem;
-            margin-bottom: 6px;
+            font-size: 0.8rem;
+            margin-bottom: 4px;
             font-weight: 700;
+            line-height: 1.2;
         }
 
         .location {
-            font-size: 0.8rem;
+            font-size: 0.6rem;
             opacity: 0.9;
             background: rgba(0, 0, 0, 0.3);
-            padding: 4px 10px;
-            border-radius: 12px;
+            padding: 2px 6px;
+            border-radius: 8px;
             font-weight: 600;
         }
 
         .legend {
             background: rgba(255, 105, 180, 0.1);
             backdrop-filter: blur(20px);
-            border-radius: 35px;
-            padding: 35px;
+            border-radius: 20px;
+            padding: 20px;
             border: 3px solid rgba(255, 105, 180, 0.3);
-            box-shadow: 0 30px 60px rgba(255, 105, 180, 0.2);
-            margin-bottom: 40px;
+            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.2);
+            margin-bottom: 20px;
         }
 
         .legend h3 {
@@ -453,8 +398,8 @@
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
-            font-size: 2.5rem;
-            margin-bottom: 30px;
+            font-size: 1.8rem;
+            margin-bottom: 20px;
             font-weight: 700;
         }
 
@@ -462,134 +407,359 @@
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
-            gap: 20px;
+            gap: 10px;
         }
 
         .legend-item {
             display: flex;
             align-items: center;
-            gap: 15px;
+            gap: 10px;
             background: rgba(255, 255, 255, 0.95);
-            padding: 15px 25px;
-            border-radius: 30px;
+            padding: 10px 15px;
+            border-radius: 20px;
             font-weight: 700;
             color: #4a148c;
-            box-shadow: 0 10px 30px rgba(255, 105, 180, 0.3);
+            box-shadow: 0 8px 20px rgba(255, 105, 180, 0.3);
             transition: all 0.3s ease;
             border: 2px solid rgba(255, 105, 180, 0.2);
+            font-size: 0.9rem;
         }
 
         .legend-item:hover {
-            transform: translateY(-8px) scale(1.05);
-            box-shadow: 0 20px 40px rgba(255, 105, 180, 0.5);
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 105, 180, 0.5);
         }
 
         .legend-color {
-            width: 25px;
-            height: 25px;
+            width: 20px;
+            height: 20px;
             border-radius: 50%;
-            border: 3px solid white;
-            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+            border: 2px solid white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            flex-shrink: 0;
         }
 
-        .special-message {
-            background: linear-gradient(135deg, #ff1493, #ff69b4, #ffc0cb);
-            border-radius: 35px;
-            padding: 35px;
-            text-align: center;
-            border: 3px solid rgba(255, 255, 255, 0.3);
-            box-shadow: 0 30px 60px rgba(255, 20, 147, 0.4);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .special-message::before {
-            content: '';
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle, rgba(255, 255, 255, 0.1) 0%, transparent 70%);
-            animation: rotate 15s linear infinite;
-        }
-
-        .special-message-content {
-            position: relative;
-            z-index: 1;
-        }
-
-        .special-message h3 {
-            color: white;
-            font-size: 2.8rem;
-            margin-bottom: 20px;
-            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
-            font-weight: 700;
-        }
-
-        .special-message p {
-            color: white;
-            font-size: 1.5rem;
-            font-weight: 600;
-            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
-        }
-
-        .day-badge {
-            background: rgba(255, 255, 255, 0.25);
-            padding: 8px 20px;
-            border-radius: 25px;
-            margin: 0 8px;
-            display: inline-block;
-            backdrop-filter: blur(10px);
-            border: 2px solid rgba(255, 255, 255, 0.3);
-            font-weight: 700;
-        }
-
-        /* Responsive design */
-        @media (max-width: 768px) {
-            .timetable {
-                grid-template-columns: 100px 1fr;
-                gap: 8px;
+        /* Desktop/Laptop specific styles */
+        @media (min-width: 1024px) {
+            body {
+                padding: 20px;
+            }
+            
+            .header {
+                border-radius: 40px;
+                padding: 40px;
+                margin-bottom: 40px;
             }
             
             .header h1 {
-                font-size: 2.8rem;
+                font-size: 4.5rem;
             }
             
-            .bouncing-heart {
-                font-size: 3.2rem;
+            .heart-icon {
+                font-size: 4.5rem;
+            }
+            
+            .name {
+                font-size: 4.5rem;
+            }
+            
+            .subtitle {
+                font-size: 2.2rem;
+            }
+            
+            .timetable-container {
+                border-radius: 35px;
+                padding: 30px;
+                margin-bottom: 40px;
+            }
+            
+            .timetable {
+                grid-template-columns: 140px repeat(5, 1fr);
+                gap: 12px;
+                margin-bottom: 20px;
+                min-width: unset;
+            }
+            
+            .time-header, .day-header {
+                padding: 20px;
+                border-radius: 25px;
+            }
+            
+            .time-header {
+                writing-mode: vertical-lr;
+                font-size: 1rem;
+            }
+            
+            .day-header {
+                font-size: 1.3rem;
+            }
+            
+            .class-slot {
+                padding: 16px;
+                border-radius: 25px;
+                min-height: 90px;
+                border: 4px solid;
+            }
+            
+            .class-slot:hover {
+                transform: scale(1.1) rotate(1deg) translateY(-8px);
+            }
+            
+            .person-tag {
+                font-size: 0.9rem;
+                margin-bottom: 8px;
+                padding: 4px 12px;
+                border-radius: 15px;
+            }
+            
+            .class-name {
+                font-size: 1rem;
+                margin-bottom: 6px;
+            }
+            
+            .location {
+                font-size: 0.8rem;
+                padding: 4px 10px;
+                border-radius: 12px;
+            }
+            
+            .legend {
+                border-radius: 35px;
+                padding: 35px;
+                margin-bottom: 40px;
+            }
+            
+            .legend h3 {
+                font-size: 2.5rem;
+                margin-bottom: 30px;
+            }
+            
+            .legend-grid {
+                gap: 20px;
+            }
+            
+            .legend-item {
+                gap: 15px;
+                padding: 15px 25px;
+                border-radius: 30px;
+                font-size: 1rem;
+            }
+            
+            .legend-color {
+                width: 25px;
+                height: 25px;
+                border: 3px solid white;
+            }
+            
+            .lunch-together::after {
+                top: 5px;
+                right: 5px;
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Tablet specific styles */
+        @media (min-width: 768px) and (max-width: 1023px) {
+            .header h1 {
+                font-size: 3.5rem;
+            }
+            
+            .heart-icon {
+                font-size: 3.5rem;
+            }
+            
+            .name {
+                font-size: 3.5rem;
             }
             
             .subtitle {
                 font-size: 1.8rem;
             }
             
-            .quick-stats {
-                gap: 15px;
+            .timetable {
+                grid-template-columns: 120px repeat(5, 1fr);
+                gap: 10px;
             }
             
-            .stat-badge {
-                padding: 12px 20px;
-                font-size: 1rem;
+            .class-slot {
+                min-height: 80px;
+                padding: 12px 8px;
+            }
+            
+            .person-tag {
+                font-size: 0.8rem;
+                margin-bottom: 6px;
+            }
+            
+            .class-name {
+                font-size: 0.9rem;
+                margin-bottom: 5px;
+            }
+            
+            .location {
+                font-size: 0.7rem;
             }
         }
 
-        /* Create floating particles */
-        .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
-        .particle:nth-child(2) { left: 20%; animation-delay: 1s; }
-        .particle:nth-child(3) { left: 30%; animation-delay: 2s; }
-        .particle:nth-child(4) { left: 40%; animation-delay: 3s; }
-        .particle:nth-child(5) { left: 50%; animation-delay: 4s; }
-        .particle:nth-child(6) { left: 60%; animation-delay: 5s; }
-        .particle:nth-child(7) { left: 70%; animation-delay: 6s; }
-        .particle:nth-child(8) { left: 80%; animation-delay: 7s; }
-        .particle:nth-child(9) { left: 90%; animation-delay: 1.5s; }
-        .particle:nth-child(10) { left: 15%; animation-delay: 2.5s; }
-        .particle:nth-child(11) { left: 35%; animation-delay: 3.5s; }
-        .particle:nth-child(12) { left: 55%; animation-delay: 4.5s; }
-        .particle:nth-child(13) { left: 75%; animation-delay: 5.5s; }
-        .particle:nth-child(14) { left: 85%; animation-delay: 6.5s; }
-        .particle:nth-child(15) { left: 25%; animation-delay: 7.5s; }
+        /* Small mobile styles */
+        @media (max-width: 480px) {
+            body {
+                padding: 5px;
+            }
+            
+            .header {
+                padding: 15px;
+                border-radius: 15px;
+                margin-bottom: 15px;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .heart-icon {
+                font-size: 1.8rem;
+            }
+            
+            .name {
+                font-size: 1.8rem;
+            }
+            
+            .subtitle {
+                font-size: 1rem;
+            }
+            
+            .timetable-container {
+                padding: 10px;
+                border-radius: 15px;
+            }
+            
+            .timetable {
+                grid-template-columns: 80px repeat(5, 1fr);
+                gap: 6px;
+                min-width: 700px; /* Forces horizontal scroll */
+            }
+            
+            .time-header, .day-header {
+                padding: 8px 4px;
+                border-radius: 10px;
+                font-size: 0.7rem;
+            }
+            
+            .day-header {
+                font-size: 0.8rem;
+            }
+            
+            .class-slot {
+                min-height: 60px;
+                padding: 6px 4px;
+                border-radius: 10px;
+                border: 2px solid;
+            }
+            
+            .person-tag {
+                font-size: 0.6rem;
+                padding: 1px 6px;
+                margin-bottom: 3px;
+            }
+            
+            .class-name {
+                font-size: 0.7rem;
+                margin-bottom: 3px;
+                line-height: 1.1;
+            }
+            
+            .location {
+                font-size: 0.5rem;
+                padding: 1px 4px;
+            }
+            
+            .legend {
+                padding: 15px;
+                border-radius: 15px;
+            }
+            
+            .legend h3 {
+                font-size: 1.5rem;
+                margin-bottom: 15px;
+            }
+            
+            .legend-grid {
+                gap: 8px;
+            }
+            
+            .legend-item {
+                font-size: 0.8rem;
+                padding: 8px 12px;
+                gap: 8px;
+                border-radius: 15px;
+            }
+            
+            .legend-color {
+                width: 16px;
+                height: 16px;
+            }
+            
+            .lunch-together::after {
+                top: 2px;
+                right: 2px;
+                font-size: 1rem;
+            }
+            
+            .heart {
+                font-size: 20px;
+            }
+        }
+
+        /* Ultra-wide screen optimization */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1600px;
+            }
+            
+            .timetable {
+                grid-template-columns: 160px repeat(5, 1fr);
+                gap: 15px;
+            }
+            
+            .header h1 {
+                font-size: 5rem;
+            }
+            
+            .heart-icon {
+                font-size: 5rem;
+            }
+            
+            .name {
+                font-size: 5rem;
+            }
+            
+            .subtitle {
+                font-size: 2.5rem;
+            }
+        }
+
+        /* Horizontal scroll hint for mobile */
+        @media (max-width: 767px) {
+            .timetable-container::after {
+                content: '← Swipe to see more →';
+                position: absolute;
+                bottom: 5px;
+                left: 50%;
+                transform: translateX(-50%);
+                color: rgba(255, 255, 255, 0.7);
+                font-size: 0.7rem;
+                font-weight: 600;
+                text-align: center;
+                pointer-events: none;
+                animation: fade-hint 3s ease-in-out infinite;
+            }
+            
+            @keyframes fade-hint {
+                0%, 100% { opacity: 0.7; }
+                50% { opacity: 1; }
+            }
+        }
     </style>
 </head>
 <body>
@@ -607,7 +777,7 @@
         <div class="particle"></div>
         <div class="particle"></div>
         <div class="particle"></div>
-        <div class="particle"></div>
+        <div class="div"></div>
         <div class="particle"></div>
     </div>
 
@@ -627,12 +797,12 @@
     <div class="container">
         <div class="header">
             <div class="header-content">
-                <h1>Arjun <span class="bouncing-heart">💕</span> Shruthika</h1>
+                <h1>
+                    <span class="name">Arjun</span>
+                    <span class="heart-icon">❤️</span>
+                    <span class="name">Shruthika</span>
+                </h1>
                 <p class="subtitle">Our Enchanted Week Together! ✨</p>
-                <div class="quick-stats">
-                    <div class="stat-badge">🍽️ 4 Magical Lunch Dates!</div>
-                    <div class="stat-badge">💖 Wednesday = Full Day!</div>
-                </div>
             </div>
         </div>
 
@@ -871,26 +1041,6 @@
                 </div>
             </div>
         </div>
-
-        <div class="special-message">
-            <div class="special-message-content">
-                <h3>💝 Special Couple Days 💝</h3>
-                <p>
-                    <span class="day-badge">Wednesday</span> Full day together! 🎉
-                    <br><br>
-                    <span class="day-badge">Tue/Thu/Fri</span> Amazing lunch dates! 🥰
-                </p>
-            </div>
-        </div>
     </div>
 </body>
 </html>
-
-
-    
-              <script>
-                              
-              </script>
-                        </body>
-                        </html>
-                    
